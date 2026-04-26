@@ -1,0 +1,41 @@
+/**
+ * @name cutie
+ * @description Allows you to customize Discord's native Color Scheme.
+ * @author DevilBro
+ * @version 1.0.0
+ * @authorId 278543574059057154
+ * @invite Jx3TjNS
+ * @donate https://www.paypal.me/MircoWittrien
+ * @patreon https://www.patreon.com/MircoWittrien
+ * @website https://mwittrien.github.io/
+ * @source https://github.com/mwittrien/BetterDiscordAddons/tree/master/Themes/DiscordRecolor/
+ * @BDEditor DiscordRecolor
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Clicker+Script:wght@100;300;400;500;700&display=swap');
+@import url('https://mwittrien.github.io/BetterDiscordAddons/Themes/DiscordRecolor/DiscordRecolor.css');
+
+:root {
+  --accentcolor: 201,146,166;
+  --accentcolor2: 201,146,166;
+  --linkcolor: 54,28,38;
+  --mentioncolor: 201,146,166;
+  --textbrightest: 103,60,76;
+  --textbrighter: 81,41,55;
+  --textbright: 73,37,51;
+  --textdark: 49,24,33;
+  --textdarker: 57,35,43;
+  --textdarkest: 45,18,28;
+  --font: Clicker Script;
+  --backgroundaccent: 255,211,227;
+  --backgroundprimary: 115,85,96;
+  --backgroundsecondary: 255,211,227;
+  --backgroundsecondaryalt: 255,211,227;
+  --backgroundtertiary: 215,159,180;
+  --backgroundfloating: 255,211,227;
+  --settingsicons: 1;
+}
+
+/* Any custom CSS below here */
+
+
